@@ -76,3 +76,7 @@ result or evidence that the scalar request datum is resolved.
 No new network requests or catchment acceptance were performed.
 Do not manufacture native-centre ARR responses from these BoM values.
 Additional authentic centre captures require distinct request provenance.
+
+## Complete native-centre and catchment evidence
+
+[Native-centre captures](arr-native-centres/README.md) retain all 36 genuine ARR JSON responses and provenance. [Authentic Geofabric catchment](catchment-26775986/README.md) retains both original service responses. The original archive and research workflow are not tracked in this data delivery. Full-grid diagnostic: 11,608/11,700 exact; 92 five-minute differences, maximum 0.05 mm. Scientific datum/precision confirmation remains outstanding.
