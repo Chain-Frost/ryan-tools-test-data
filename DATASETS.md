@@ -29,3 +29,11 @@ The `raster` directory is generated locally by `generate_raster_fixtures.py`.
 It contains no third-party source data: all pixel values, names, transforms,
 and vector geometry are deterministic synthetic examples created for testing
 the raster utilities in `ryan-tools`.
+
+## Spatial IFD rainfall reference data
+
+The [northern NSW spatial IFD fixture](hydrology/spatial-ifd-nsw-2026-12-01/README.md) preserves original
+BoM 2016 individual ASCII depth grids, projection definition and ARR Data Hub
+2026v1 point JSON received 2026-12-01. Manifests record original archive and
+member hashes, attribution, registration and the initial diagnostic. No ZIP
+archives, proprietary project geometry or converted grids are included.

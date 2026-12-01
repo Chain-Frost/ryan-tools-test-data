@@ -69,3 +69,6 @@ live under [`raster`](raster/README.md). Regenerate them with
 
 Historical branches under `archive/` preserve test-data changes that were not reachable from the source
 repository's `main` branch. XLSX files were intentionally removed from all history during extraction.
+
+Original BoM extent grids and an ARR point response for spatial IFD testing
+are documented in [the northern NSW reference fixture](hydrology/spatial-ifd-nsw-2026-12-01/README.md).
