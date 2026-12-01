@@ -1,0 +1,48 @@
+{
+  "request_limit": "one documented ARR point GET and one bounded Geofabric query; no retries",
+  "datum_hypothesis": "untransformed GDA94 scalar coordinates; not provider confirmation",
+  "arr": {
+    "receipt": {
+      "request_url": "https://data.arr-software.org/?lat_coord=-29.4875&lon_coord=152.5875&type=json&AllIFDDatasets=1",
+      "response_url": "https://data.arr-software.org/?lat_coord=-29.4875&lon_coord=152.5875&type=json&AllIFDDatasets=1",
+      "http_status": 200,
+      "retrieved_utc": "2026-12-01T05:33:35.466353+00:00",
+      "content_type": "application/json",
+      "sha256": "bf0e357cbdd4195a9cc65235f728c5f65a2c1990b7910d154e704055faaf1bc9",
+      "size_bytes": 159734,
+      "filename": "arr.json"
+    },
+    "diagnostic": {
+      "version": "2026v1",
+      "row": 0,
+      "col": 0,
+      "events": 325,
+      "exact_matches": 323,
+      "bias_mm": "-0.0001538461538461538461538461538",
+      "mae_mm": "0.0001538461538461538461538461538",
+      "rmse_mm": 0.002,
+      "max_absolute_mm": "0.03",
+      "max_relative_percent": "0.3322259136212624584717607973",
+      "differences": [
+        {
+          "duration_min": 5,
+          "aep_percent": "63.2",
+          "bom_mm": "8.12",
+          "arr_mm": "8.1",
+          "residual_mm": "-0.02"
+        },
+        {
+          "duration_min": 5,
+          "aep_percent": "50.0",
+          "bom_mm": "9.03",
+          "arr_mm": "9.0",
+          "residual_mm": "-0.03"
+        }
+      ],
+      "classification": "single-point raw-token diagnostic; not a parity tolerance"
+    }
+  },
+  "geofabric": {
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  }
+}

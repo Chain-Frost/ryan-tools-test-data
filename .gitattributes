@@ -4,3 +4,6 @@
 # Retain original BoM/ARR fixture bytes, including CRLF and trailing spaces.
 /hydrology/spatial-ifd-nsw-2026-12-01/bom2016/** -text
 /hydrology/spatial-ifd-nsw-2026-12-01/results(2).json -text
+
+# Preserve original native-centre response/receipt bytes.
+/hydrology/spatial-ifd-nsw-2026-12-01/arr-native-centres/*.json -text
