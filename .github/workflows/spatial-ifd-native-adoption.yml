@@ -1,0 +1,38 @@
+name: Adopt verified native IFD source fixtures
+on:
+  push:
+    branches:
+      - research/spatial-ifd-native-adoption-20261201
+    paths:
+      - .github/workflows/spatial-ifd-native-adoption.yml
+      - research/spatial_ifd_native_adoption.py
+permissions:
+  contents: write
+jobs:
+  adopt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/checkout@v6
+        with:
+          repository: Chain-Frost/ryan-tools
+          ref: e5cba1a79408ff042824e626ec7153a3070e088c
+          path: parent-evidence
+          sparse-checkout: docs/work/evidence/spatial-ifd
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Verify raw bytes and all independent decimal comparisons
+        run: |
+          test "$(git -C parent-evidence rev-parse HEAD)" = e5cba1a79408ff042824e626ec7153a3070e088c
+          python research/spatial_ifd_native_adoption.py
+      - name: Commit only verified fixture changes, excluding research workflow
+        run: |
+          test "${GITHUB_REF}" = refs/heads/research/spatial-ifd-native-adoption-20261201
+          git switch -c data/spatial-ifd-native-centres-20261201 5c97b1b7bd898422b88a29d6109e2859084c1cf7
+          git add -- .gitattributes DATASETS.md hydrology/spatial-ifd-nsw-2026-12-01/README.md hydrology/spatial-ifd-nsw-2026-12-01/arr-native-centres hydrology/spatial-ifd-nsw-2026-12-01/catchment-26775986
+          git diff --cached --stat
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Retain complete native ARR centre and Geofabric fixtures"
+          git push origin HEAD:refs/heads/data/spatial-ifd-native-centres-20261201
