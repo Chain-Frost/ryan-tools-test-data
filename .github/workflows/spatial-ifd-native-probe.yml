@@ -1,0 +1,29 @@
+name: Spatial IFD native-source qualification probe
+on:
+  push:
+    branches:
+      - research/spatial-ifd-native-probe-20261201
+    paths:
+      - .github/workflows/spatial-ifd-native-probe.yml
+      - research/spatial_ifd_native_probe.py
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Probe public sources and compare one native point
+        run: python research/spatial_ifd_native_probe.py
+      - name: Preserve raw source bytes and receipt
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: spatial-ifd-native-probe
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 14
