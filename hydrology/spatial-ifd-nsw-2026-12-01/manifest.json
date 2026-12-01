@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "received_date": "2026-12-01",
+  "download_timestamp_utc": null,
+  "source": "Owner-supplied browser downloads; exact retrieval timestamp and response headers not embedded.",
+  "sources": {
+    "bom": {
+      "url": "https://www.bom.gov.au/water/designRainfalls/revised-ifd/",
+      "help": "https://www.bom.gov.au/water/designRainfalls/revised-ifd/?content=help",
+      "dataset": "BoM 2016",
+      "units": "mm",
+      "requested_extent": {
+        "west": 152.575,
+        "south": -29.625,
+        "east": 152.7,
+        "north": -29.5
+      },
+      "copyright": "© Commonwealth of Australia 2016, Bureau of Meteorology",
+      "license": "CC BY 4.0",
+      "conditions": "https://www.bom.gov.au/copyright"
+    },
+    "arr": {
+      "url": "https://data.arr-software.org/about",
+      "source_metadata": "https://data.arr-software.org/ifd_general",
+      "version": "2026v1",
+      "input": {
+        "latitude": -29.573,
+        "longitude": 152.648
+      },
+      "source_path": [
+        "AllIFDDatasets",
+        "BoM IFD Depths"
+      ],
+      "baseline": "1961–1990",
+      "scalar_request_datum": "not declared in payload",
+      "copyright": "© Commonwealth of Australia (Geoscience Australia); BoM IFD depths © Commonwealth of Australia 2016, Bureau of Meteorology",
+      "license": "CC BY 4.0"
+    }
+  },
+  "original_archives_not_stored": [
+    {
+      "name": "IFD_Extent.zip",
+      "size_bytes": 77270,
+      "sha256": "b33c5bb1f888a012295d8a747019ebf49bbd612ce723b03d1ef6b77fbe634565",
+      "members": 262,
+      "crc_ok": true
+    },
+    {
+      "name": "All_Extent(5).zip",
+      "size_bytes": 155719,
+      "sha256": "e065feb3c18ad10add3057b62923939498b70d6f93e7f9e557ccbedb60c6140b",
+      "members": 523,
+      "crc_ok": true
+    }
+  ],
+  "retained": {
+    "bom_directory": "bom2016",
+    "bom_member_manifest": "bom2016-members.json",
+    "member_count": 523,
+    "bom_uncompressed_size_bytes": 157724,
+    "subset_note": "All 262 members of IFD_Extent.zip are byte-identical to the corresponding members of All_Extent(5).zip; each original member retained once.",
+    "arr_json": {
+      "name": "results(2).json",
+      "size_bytes": 162875,
+      "sha256": "ccbcf3a9a9966ce511d753d30ea175fa21e5f23aea17df67becf1213ed5cab68",
+      "git_blob": "ad2cedb42915f62b7b8bf6360782262a30dfa3d7"
+    }
+  },
+  "grid": {
+    "crs": "EPSG:4283",
+    "datum": "GDA94",
+    "ellipsoid": "GRS80",
+    "rows": 6,
+    "cols": 6,
+    "cell_size_degrees": 0.025,
+    "xllcorner": 152.575,
+    "yllcorner": -29.625,
+    "east_edge": 152.725,
+    "north_edge": -29.475,
+    "northwest_centre": {
+      "latitude": -29.4875,
+      "longitude": 152.5875
+    },
+    "southeast_centre": {
+      "latitude": -29.6125,
+      "longitude": 152.7125
+    },
+    "nodata": -9999,
+    "valid_depth_tokens": 18792,
+    "nodata_depth_tokens": 0,
+    "stored_significant_figures": 3,
+    "durations_min": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      45,
+      60,
+      90,
+      120,
+      180,
+      270,
+      360,
+      540,
+      720,
+      1080,
+      1440,
+      1800,
+      2160,
+      2880,
+      4320,
+      5760,
+      7200,
+      8640,
+      10080
+    ],
+    "aep_filename_codes": [
+      50,
+      100,
+      200,
+      500,
+      1000,
+      2000,
+      5000,
+      10000,
+      18127,
+      20000,
+      39347,
+      50000,
+      63212,
+      86466,
+      95021,
+      98168,
+      99752,
+      99999
+    ]
+  },
+  "diagnostic": {
+    "classification": "Single supplied off-centre ARR point; not spatial-grid acceptance",
+    "row_zero_based": 3,
+    "col_zero_based": 2,
+    "reference_centre": {
+      "latitude": -29.5625,
+      "longitude": 152.6375
+    },
+    "arr_durations": 25,
+    "arr_probabilities": 13,
+    "probability_filename_aliases": {
+      "63.2": "63212",
+      "39.35": "39347",
+      "18.13": "18127"
+    },
+    "compared_event_pairs": 325,
+    "exact_decimal_matches": 322,
+    "mean_bias_mm": 0.0004,
+    "mae_mm": 0.0004,
+    "rmse_mm": 0.004187894642712677,
+    "max_absolute_error_mm": 0.05,
+    "max_absolute_percent": 0.5025125628140703,
+    "differences": [
+      {
+        "duration_min": 5,
+        "arr_aep_percent": 63.2,
+        "bom_mm": 8.06,
+        "arr_mm": 8.1,
+        "residual_mm": 0.04
+      },
+      {
+        "duration_min": 5,
+        "arr_aep_percent": 50,
+        "bom_mm": 8.96,
+        "arr_mm": 9,
+        "residual_mm": 0.04
+      },
+      {
+        "duration_min": 5,
+        "arr_aep_percent": 39.35,
+        "bom_mm": 9.95,
+        "arr_mm": 10,
+        "residual_mm": 0.05
+      }
+    ],
+    "limitation": "Compatible with rounding BoM depths to tenths of a millimetre; upstream raw rounding policy unconfirmed. No blanket tolerance adopted."
+  }
+}

@@ -1,2 +1,6 @@
 # Retained RORB 6.45 fixtures and provenance hashes require exact checkout bytes.
 /RORB/6.45-490-event-reader-example/** -text
+
+# Retain original BoM/ARR fixture bytes, including CRLF and trailing spaces.
+/hydrology/spatial-ifd-nsw-2026-12-01/bom2016/** -text
+/hydrology/spatial-ifd-nsw-2026-12-01/results(2).json -text
