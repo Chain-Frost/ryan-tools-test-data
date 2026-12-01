@@ -31,6 +31,8 @@ jobs:
       - name: Commit only verified fixture changes, excluding research workflow
         run: |
           test "${GITHUB_REF}" = refs/heads/research/spatial-ifd-native-adoption-20261201
+          git fetch --depth=1 origin 5c97b1b7bd898422b88a29d6109e2859084c1cf7
+          test "$(git rev-parse FETCH_HEAD)" = 5c97b1b7bd898422b88a29d6109e2859084c1cf7
           git switch -c data/spatial-ifd-native-centres-20261201 5c97b1b7bd898422b88a29d6109e2859084c1cf7
           git add -- .gitattributes DATASETS.md hydrology/spatial-ifd-nsw-2026-12-01/README.md hydrology/spatial-ifd-nsw-2026-12-01/arr-native-centres hydrology/spatial-ifd-nsw-2026-12-01/catchment-26775986
           git diff --cached --stat
