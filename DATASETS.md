@@ -37,3 +37,5 @@ BoM 2016 individual ASCII depth grids, projection definition and ARR Data Hub
 2026v1 point JSON received 2026-12-01. Manifests record original archive and
 member hashes, attribution, registration and the initial diagnostic. No ZIP
 archives, proprietary project geometry or converted grids are included.
+
+The [complete native-centre capture](hydrology/spatial-ifd-nsw-2026-12-01/arr-native-centres/README.md) and [authentic catchment](hydrology/spatial-ifd-nsw-2026-12-01/catchment-26775986/README.md) extend the original extent fixture with unchanged ARR and Geofabric JSON, provenance, attribution and independently replayed diagnostic results.

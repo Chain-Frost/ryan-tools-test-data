@@ -1,0 +1,15 @@
+{
+  "source_commit": "e5cba1a79408ff042824e626ec7153a3070e088c",
+  "original_archive_sha256": "7a6818278db1f9fe28cd993afbd932f208524eefbb030f477656e71438f37002",
+  "centres": 36,
+  "events": 325,
+  "paired_values": 11700,
+  "exact": 11608,
+  "rounding_diagnostic_matches": 11700,
+  "bias_mm": "0.00008290598290598290598290598291",
+  "mae_mm": "0.0002452991452991452991452991453",
+  "rmse_mm": 0.002988582261143891,
+  "max_abs_mm": "0.05",
+  "max_abs_percent": "0.6211180124223602484472049689",
+  "classification": "Independent exact-token replay; provider datum and raw rounding rule unconfirmed."
+}
