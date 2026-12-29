@@ -60,8 +60,24 @@ git push
 If `git submodule update` detaches the test-data checkout again later, run
 `git switch main` before making the next update.
 
-The Python tests remain in `ryan-tools`. Running them without this repository populated at
-`tests/test_data` is unsupported and fails during pytest startup.
+## Which tests need the data?
+
+The [Ryan Tools test configuration](https://github.com/Chain-Frost/ryan-tools/blob/main/tests/conftest.py)
+checks the required paths before collection when pytest runs with
+`--require-test-data`. Hosted integration runs use this option. A focused test
+that uses only synthetic inputs can run without the submodule. Tests requesting
+`project_test_data` or `raster_test_data` still check the requested files when
+the fixture is used.
+
+From the parent checkout, verify the fixture paths without running a model:
+
+```bash
+python -m pytest tests/repo_scripts/test_check_work_register.py --require-test-data --collect-only -q
+```
+
+The specialist packages maintain their own tests. For Ryan Tools integration
+tests, use the data commit recorded in the parent checkout so results can be
+reproduced.
 
 Small synthetic raster fixtures used by the GDAL, raster, and TUFLOW utilities
 live under [`raster`](raster/README.md). Regenerate them with
